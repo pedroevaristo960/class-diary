@@ -3,7 +3,16 @@
   "private": true,
   "version": "1.0.0",
   "description": "Class Diary - Gestão de turmas e controlo de presença com SQLite local",
-  "author": "Pedro Evaristo",
+  "author": "Pedro Evaristo <pedroevaristo960@gmail.com> (https://github.com/pedroevaristo960)",
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/pedroevaristo960/class-diary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pedroevaristo960/class-diary.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pedroevaristo960/class-diary/issues"
+  },
   "type": "module",
   "main": "dist-electron/main.js",
   "scripts": {

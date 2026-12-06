@@ -1,6 +1,11 @@
-# 📚 Class Diary
+# Class Diary
 
-> Aplicação para gestão de turmas e controlo digital de presença.
+Aplicação desktop para gestão de turmas, controlo digital de presença e acompanhamento académico.
+
+**Versão:** 1.0.0  
+**Autor:** Pedro Evaristo  
+**Repositório:** https://github.com/pedroevaristo960/class-diary  
+**Licença:** Todos os direitos reservados. Consulte o ficheiro [LICENSE](LICENSE).
 
 ## 📖 Sobre o Projeto
 
@@ -85,11 +90,11 @@ A aplicação procura resolver um problema simples e recorrente no ambiente esco
 
 O projeto foi desenvolvido utilizando:
 
-| Tecnologia | Utilização |
-|---|---|
-| **React** | Construção da interface |
-| **TypeScript** | Tipagem e segurança do código |
-| **Vite** | Ambiente de desenvolvimento e build |
+| Tecnologia     | Utilização                          |
+| -------------- | ----------------------------------- |
+| **React**      | Construção da interface             |
+| **TypeScript** | Tipagem e segurança do código       |
+| **Vite**       | Ambiente de desenvolvimento e build |
 
 ---
 
@@ -131,6 +136,13 @@ npm run dev
 Depois, abra a URL apresentada pelo Vite no terminal.
 
 ---
+
+## Documentação
+
+- [Arquitetura do projeto](docs/ARCHITECTURE.md)
+- [Ambiente de desenvolvimento](docs/DEVELOPMENT.md)
+- [Como contribuir](CONTRIBUTING.md)
+- [Licença](LICENSE)
 
 ## 📦 Scripts Disponíveis
 
@@ -233,22 +245,17 @@ O Class Diary encontra-se em desenvolvimento e poderá receber novas funcionalid
 
 ## 🤝 Contribuição
 
-Contribuições, sugestões e melhorias são bem-vindas.
-
-Para contribuir:
-
-1. Faça um fork do projeto.
-2. Crie uma branch para a sua alteração.
-3. Implemente e teste as alterações.
-4. Faça commit das alterações.
-5. Abra um Pull Request.
+Contribuições devem seguir as orientações em [CONTRIBUTING.md](CONTRIBUTING.md).
+Antes de qualquer integração, consulte o proprietário do projeto.
 
 ---
 
-## 👨‍💻 Projeto
+## 👨‍💻 Autoria e contacto
 
-**Class Diary**
+**Desenvolvedor:** Pedro Evaristo  
+**Email:** pedroevaristo960@gmail.com  
+**GitHub:** https://github.com/pedroevaristo960
 
-Uma ferramenta simples para tornar a gestão diária da sala de aula mais eficiente.
-
-> **Organizar melhor. Registar mais rápido. Ensinar melhor.**
+Copyright (c) 2026 Pedro Evaristo. Todos os direitos reservados.
+O uso, cópia, alteração, distribuição e comercialização dependem de autorização
+prévia por escrito. Consulte [LICENSE](LICENSE).
